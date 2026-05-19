@@ -1,0 +1,96 @@
+MD Danish Qureshi
+LinkedIn | +91 7692829866 | +91 6260958716 | web-portfolio | DanishQureshi2@outlook.com
+danishqureshioffical@gmail.com | Github | Open to Remote | Open to Relocate
+
+EXPERTISE & TECHNICAL SKILLS
+AI & Machine Learning: Large Language Model (LLM) Architecture, Local AI Model Deployment, Model Context Protocol (MCP), AI-Generated Image Detection in real-time, Prompt Engineering, Gemini API Integration, Vector Databases.
+
+Languages: Java, JavaScript, Python.
+
+Libraries/Frameworks: Spring Boot, React.js, React Native, Node.js, Electron.js, Hibernate.
+
+Databases: MySQL, MongoDB, PostgreSQL.
+
+Architecture: REST APIs, Microservices, Advanced Database Aggregation.
+
+Tools & Software: Git, GitHub, Jenkins, Apache Kafka, Hoppscotch, TickTick, Google AI Pro (5TB Environment).
+
+PROFESSIONAL EXPERIENCE
+Systems Architecture & Technical Support
+Conexio.ai | 12/2025 - Present
+
+Executed large-scale database migration projects and mass data updates across production MongoDB collections, including complex vehicle journey data audits to resolve reporting discrepancies.
+
+Developed custom MongoDB aggregation scripts and executed data updates for account identifiers and VIN corrections.
+
+Implemented Gamma Latency automated technical support reporting, building scripts for Jira data extraction and S3 arrival time auditing.
+
+
+Freelance Software Developer
+Remote | 01/2024 - Present
+
+Parvati Pathology Lab: Auto-generate accurate lab test reports with abnormal value highlighting and export to PDF/CSV.
+
+Built a smart doctor appointment system to book, manage, and track patient appointments with real-time availability and automated reminders.
+
+Built a donation-friendly NGO landing page with impactful storytelling, volunteer signup, and integrated secure payment gateway for seamless contributions.
+
+Jr. Software Developer
+CAI INFO INDIA | Bengaluru | 02/2023 - 12/2023
+
+Developed a notification system using the Observer Design Pattern, enabling real-time updates across multiple services.
+
+Built and optimized RESTful APIs with Java, Spring Boot, and MySQL, improving response times and frontend performance.
+
+Designed and implemented a microservices architecture, ensuring scalability, maintainability, and fault tolerance.
+
+Integrated React.js for dynamic UI components, enhancing user experience and interactivity.
+
+Optimized MySQL queries, improving database retrieval speed and reducing system latency.
+
+Wrote unit tests with JUnit, resolving 50+ issues and ensuring application stability.
+
+Collaborated in an Agile development environment, working closely with cross-functional teams for feature enhancements.
+
+KEY PROJECTS
+Dara (Internal AI Knowledge Base) | Tech Stack: Python, Local LLMs, Vector Databases
+
+Architected and officially named "Dara," an internal AI knowledge base project.
+
+Integrated local AI models to streamline internal data retrieval and technical support documentation.
+
+AI-Image Detection Browser Extension | Tech Stack: JavaScript, Browser Extension APIs
+
+Currently developing a real-time browser extension designed to detect AI-generated images on the fly.
+
+Managing technology stack selection and extensive dataset collection for model accuracy.
+
+MailToneChanger | Tech Stack: React.js, Spring Boot, Gemini API, Maven/Gradle, Git
+
+Developed an AI-powered web app using Spring Boot and React.js to analyze and transform email tones via the Gemini API.
+
+Built a Chrome extension for seamless email tone customization, enhancing user accessibility and workflow efficiency.
+
+Secure Banking Application | Tech Stack: Java, Spring Boot, Spring Security, MySQL, RESTful APIs, Mockito
+
+Developed a secure online banking application utilizing Spring Security JWT for user authentication, encrypted transaction history, and fund transfers.
+
+EDUCATION & CERTIFICATIONS
+B.Tech (EEE) | RUNGTA COLLEGE OF ENGINEERING AND TECHNOLOGY | Bhilai, CG, INDIA | July 2016 - July 2020
+
+Java Full Stack Developer Certified from J Spiders, Bengaluru
+
+Earned a 5-star rating on HackerRank in Problem Solving and Java
+
+EXTENDED PERSONAL PROFILE & INTERESTS
+Science & Astrophysics
+Deeply invested in both theoretical and practical sciences. Fascinated by astrophysics, frequently exploring complex concepts like time dilation on the ISS, cosmic entropy, orbital mechanics, and the philosophical implications of quantum mechanics. Actively engages in astrophotography—capturing the moon and stars from Bhilai and Bengaluru—and utilizes tools like Universe Sandbox, Blender, and AI to generate high-fidelity cosmic visualizations and physics simulations. Also holds a strong interest in the history of nuclear physics (including the Manhattan project) and ISS thermal management systems.
+
+Music & Arts
+Enjoys a diverse and culturally rich musical palette, with a strong affinity for Indian cinema soundtracks (such as Fighter, Stree 2, and Kalki 2898 AD), epic orchestral pieces, and independent Indian rap/hip-hop (including artists like Hanumankind and Sidhu Moose Wala). Beyond listening, has a hands-on interest in music, occasionally spending time around keyboards and drums.
+
+Hardware & Fitness Optimization
+Passionate about high-end computer hardware, building custom gaming PCs, and modifying mechanical keyboards. Brings the same optimization mindset to fitness: highly dedicated to weightlifting, meticulous gym progress tracking, researching protein supplements, and studying scientifically backed sleep positions for maximum physical recovery.
+
+Leisure & Personal Life
+Based in Bhilai, Chhattisgarh. Enjoys playing the board game Ticket to Ride, listening to Kuku FM, and traveling across India by rail (preferring Sleeper, 3A, or 3E classes). Values quality downtime at home with Mom and Papa, celebrating milestones with chocolate cake, and hanging out with his brother Rehan (Chintu), sister Puchki, and close friends like Shifa, Babu, Sana, and Riya Jio.
